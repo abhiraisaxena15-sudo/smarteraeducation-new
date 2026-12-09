@@ -1,7 +1,7 @@
 import { site, universities, courses, primaryPhone } from '../data/site';
 
 /**
- * Admission Help chatbot ke jawab. Website ke data (site.ts) se hi
+ * SmartEra AI chatbot ke jawab. Website ke data (site.ts) se hi
  * jawab banta hai, isliye number/universities badalne par yahan
  * kuch badalne ki zaroorat nahi.
  */

@@ -22,7 +22,7 @@ export const site = {
   /** Floating WhatsApp button + form fallback isi number pe jaata hai */
   whatsapp: '916367778950',
 
-  email: 'info.smarteraeducation@gmail.com',
+  email: 'admin@smarteraeducation.in',
 
   /** TODO: address confirm karo — yeh purani website se liya gaya hai */
   address: {
